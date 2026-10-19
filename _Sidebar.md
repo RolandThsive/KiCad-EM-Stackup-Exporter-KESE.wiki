@@ -1,0 +1,34 @@
+**[Home](Home)** · **[Contents](Contents)**
+
+**Start Here**
+- [Getting Started](Getting-Started)
+- [Project Capabilities](Project-Capabilities)
+- [Examples](Examples)
+
+**Working Principle**
+- [Working Principle](Working-Principle)
+- [Stack-Up Model](Stack-Up-Model)
+- [Output Modes](Output-Modes)
+- [Choosing An Export](Choosing-An-Export)
+
+**Features**
+- [Board](Board)
+- [Copper And Traces](Copper-And-Traces)
+- [Colorizing](Colorizing)
+- [Top And Bottom Copper Finishings](Copper-Finishings)
+- [Silkscreens](Silkscreens)
+- [Solder Masks](Solder-Masks)
+
+**Reference**
+- [Parameter Reference](Parameter-Reference)
+- [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
+- [Material Properties](Material-Properties)
+- [Project Output Organization](Project-Output-Organization)
+- [KiCad And Solver Compatibility](Compatibility)
+- [openEMS Workflow](OpenEMS-Workflow)
+
+**Research And Community**
+- [Glossary](Glossary)
+- [Immediate Next Steps](Immediate-Next-Steps)
+- [Future Upgrades And Planning](Future-Upgrades-And-Planning)
+- [License](License)
