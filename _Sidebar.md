@@ -15,7 +15,7 @@
 - [Board](Board)
 - [Copper And Traces](Copper-And-Traces)
 - [Colorizing](Colorizing)
-- [Top And Bottom Copper Finishings](Copper-Finishings)
+- [Finish](Finish)
 - [Silkscreens](Silkscreens)
 - [Solder Masks](Solder-Masks)
 
