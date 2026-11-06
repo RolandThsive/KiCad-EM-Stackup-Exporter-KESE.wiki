@@ -33,6 +33,7 @@ All pages of this wiki, in reading order.
 - [Project Output Organization](Project-Output-Organization)
 - [KiCad And Solver Compatibility](Compatibility)
 - [openEMS Workflow](OpenEMS-Workflow)
+- [Feature Test Collection](Feature-Test-Collection)
 
 ## 2.5 Research And Community
 

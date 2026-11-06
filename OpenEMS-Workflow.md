@@ -148,4 +148,4 @@ In Octave the STL is read only when openEMS runs, from inside the simulation fol
 
 | Previous | Next |
 |:---|---:|
-| [KiCad And Solver Compatibility](Compatibility) | [Glossary](Glossary) |
+| [KiCad And Solver Compatibility](Compatibility) | [Feature Test Collection](Feature-Test-Collection) |

@@ -27,6 +27,7 @@
 - [Project Output Organization](Project-Output-Organization)
 - [KiCad And Solver Compatibility](Compatibility)
 - [openEMS Workflow](OpenEMS-Workflow)
+- [Feature Test Collection](Feature-Test-Collection)
 
 **Research And Community**
 - [Glossary](Glossary)

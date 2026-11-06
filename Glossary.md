@@ -1,4 +1,4 @@
-# 23. Glossary
+# 24. Glossary
 
 | Term | Meaning |
 |---|---|
@@ -46,4 +46,4 @@
 
 | Previous | Next |
 |:---|---:|
-| [openEMS Workflow](OpenEMS-Workflow) | [Immediate Next Steps](Immediate-Next-Steps) |
+| [Feature Test Collection](Feature-Test-Collection) | [Immediate Next Steps](Immediate-Next-Steps) |
