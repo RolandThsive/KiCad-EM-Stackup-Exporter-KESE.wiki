@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 - [Project Capabilities](Project-Capabilities)
 - [Examples](Examples)
+- [Time Distribution](Time-Distribution)
 
 **Working Principle**
 - [Working Principle](Working-Principle)

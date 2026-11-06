@@ -7,6 +7,7 @@ All pages of this wiki, in reading order.
 - [Getting Started](Getting-Started)
 - [Project Capabilities](Project-Capabilities)
 - [Examples](Examples)
+- [Time Distribution](Time-Distribution)
 
 ## 2.2 Working Principle
 
