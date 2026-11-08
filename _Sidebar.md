@@ -33,4 +33,5 @@
 - [Glossary](Glossary)
 - [Immediate Next Steps](Immediate-Next-Steps)
 - [Future Upgrades And Planning](Future-Upgrades-And-Planning)
+- [Credits](Credits)
 - [License](License)

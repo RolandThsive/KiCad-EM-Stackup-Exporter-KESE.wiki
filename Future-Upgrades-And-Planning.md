@@ -21,4 +21,4 @@ Planned directions, in no fixed order:
 
 | Previous | Next |
 |:---|---:|
-| [Immediate Next Steps](Immediate-Next-Steps) | [License](License) |
+| [Immediate Next Steps](Immediate-Next-Steps) | [Credits](Credits) |
