@@ -34,6 +34,7 @@ All pages of this wiki, in reading order.
 - [KiCad And Solver Compatibility](Compatibility)
 - [openEMS Workflow](OpenEMS-Workflow)
 - [Feature Test Collection](Feature-Test-Collection)
+- [Corpus Testing](Corpus-Testing)
 
 ## 2.5 Research And Community
 

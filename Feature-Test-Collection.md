@@ -2311,4 +2311,4 @@ Seconds, the median of three runs for each stage, unless marked ms; the total is
 
 | Previous | Next |
 |:---|---:|
-| [openEMS Workflow](OpenEMS-Workflow) | [Glossary](Glossary) |
+| [openEMS Workflow](OpenEMS-Workflow) | [Corpus Testing](Corpus-Testing) |

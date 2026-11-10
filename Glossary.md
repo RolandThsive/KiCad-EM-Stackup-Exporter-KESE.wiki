@@ -54,4 +54,4 @@
 
 | Previous | Next |
 |:---|---:|
-| [Feature Test Collection](Feature-Test-Collection) | [Immediate Next Steps](Immediate-Next-Steps) |
+| [Corpus Testing](Corpus-Testing) | [Immediate Next Steps](Immediate-Next-Steps) |
