@@ -384,4 +384,4 @@ How many triangles its rays test at once is `Parallel.VERIFY_TRIANGLES_AT_A_TIME
 
 | Previous | Next |
 |:---|---:|
-| [Corpus Testing](Corpus-Testing) | [Checks, Errors And Warnings](Checks-Errors-And-Warnings) |
+| [Feature Test Collection](Feature-Test-Collection) | [Checks, Errors And Warnings](Checks-Errors-And-Warnings) |

@@ -2311,4 +2311,4 @@ Seconds, the median of three runs for each stage, unless marked ms; the total is
 
 | Previous | Next |
 |:---|---:|
-| [Solder Masks](Solder-Masks) | [Corpus Testing](Corpus-Testing) |
+| [Solder Masks](Solder-Masks) | [Parameter Reference](Parameter-Reference) |
