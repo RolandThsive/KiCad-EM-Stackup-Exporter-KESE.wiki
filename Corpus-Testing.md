@@ -1,6 +1,6 @@
 # Corpus Testing
 
-Every board in [Credits](Credits), 3,100 KiCad boards from 801 open hardware projects, exported by the current KESE once for every file format each mode writes, board by board, in the style of the [Feature Test Collection](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Feature-Test-Collection):
+Every board in [Credits](Credits), 3,101 KiCad boards from 801 open hardware projects, exported by the current KESE once for every file format each mode writes, board by board, in the style of the [Feature Test Collection](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Feature-Test-Collection):
 
 - Each board was run six times, **one file format a run**: in simulation mode with GLB, with STEP, with STL and with OBJ, and in visual mode with GLB and with OBJ (visual mode is a surface, not solids, so KESE does not write STEP or STL in it). One format a run gives each format its own time, file size and peak memory.
 - Every run had the Verifier, the solder mask and the silkscreen on. Each bar of a board's chart is one stage's seconds in that run, from the `timing` block of [`report.txt`](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Project-Output-Organization#1122-reporttxt).
@@ -17,9 +17,9 @@ python run_KESE.py B --mode visual --format F --verify \
 
 **The runs used KESE version 2.4.0 (`main` at 22fd70c and 39950e6) with the default parameters otherwise and shapely 2.2.0 (GEOS 3.14.1), on a 4-core CPU with 16 GB of RAM, so `Parallel.WORKERS = 0` gave four workers ([Work Done In Parallel](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Working-Principle#74-work-done-in-parallel)). A run was stopped after 90 minutes, or once its memory passed 11 GB: that cap is a limit of the measurement, not of KESE, and a board stopped there is left out of the corpus until it passes on a machine with more memory. On another machine the seconds differ.**
 
-**A run that failed was run again on 10 November 2026, with the same settings: one that KESE had got wrong, with the fixes to KESE made for it, and one stopped at the 11 GB cap, with the cap raised to 14.5 GB. A run that passed then shows the new run, and its board says so in a Run again row; a run that failed again keeps its first result.**
+**A run that failed was run again on 10 November 2026, with the same settings: one that KESE had got wrong, with the fixes to KESE made for it, and one stopped at the 11 GB cap, with the cap raised to 14.5 GB, and, where that was not enough, on 11 November 2026, with no memory cap and no time limit on a 16 GB machine with swap added (its seconds then include waiting on the swap). A run that passed then shows the new run, and its board says so in a Run again row; a run that failed again keeps its first result.**
 
-3,093 of the 3,100 boards passed the Verifier in all six runs. The 7 others are listed by why under [What Did Not Pass](#what-did-not-pass).
+3,094 of the 3,101 boards passed the Verifier in all six runs. The 7 others are listed by why under [What Did Not Pass](#what-did-not-pass).
 
 ## Grading A Board's Complexity
 
@@ -64,7 +64,7 @@ features = the sum of the weights of the features present
 
 | Feature | Present when the file has | Weight | Boards in this corpus |
 |---|---|---:|---:|
-| Through vias | `(via (at ...` with no type | 15 | 2,712 |
+| Through vias | `(via (at ...` with no type | 15 | 2,713 |
 | Blind and buried vias | `(via blind ...`, `(via buried ...` | 40 | 33 |
 | Microvias | `(via micro ...` | 40 | 21 |
 | Backdrills | `(backdrill ...`, `(tertiary_drill ...` | 40 | 0 |
@@ -73,10 +73,10 @@ features = the sum of the weights of the features present
 | Padstacks | `(padstack ...` | 30 | 20 |
 | Slotted holes | `(drill oval ...` | 10 | 1,019 |
 | Custom pads | a pad of shape `custom` | 15 | 611 |
-| Rounded, trapezoid or chamfered pads | a pad of shape `roundrect` or `trapezoid`, or `(chamfer ...` | 10 | 2,279 |
+| Rounded, trapezoid or chamfered pads | a pad of shape `roundrect` or `trapezoid`, or `(chamfer ...` | 10 | 2,280 |
 | Drill offsets | `(drill ... (offset ...))` | 10 | 146 |
 | Arc tracks | `(arc (start ...` (KiCad 6 and later) | 15 | 373 |
-| Filled zones | `(filled_polygon ...` or `(fill_segments ...` | 20 | 2,551 |
+| Filled zones | `(filled_polygon ...` or `(fill_segments ...` | 20 | 2,552 |
 | Copper drawings | a `gr_line`, `gr_arc`, `gr_circle`, `gr_rect`, `gr_poly` or `gr_curve` on a copper layer | 10 | 668 |
 | Copper text | a `gr_text` on a copper layer | 10 | 475 |
 | Curved board outline | an arc, circle or curve on `Edge.Cuts` | 10 | 1,655 |
@@ -105,11 +105,11 @@ The boards are numbered in order of project and then path, 108 to a page.
 | [Corpus Page 3](Corpus-Testing-03) | 217 to 324 | 11 | 108 |
 | [Corpus Page 4](Corpus-Testing-04) | 325 to 432 | 93 | 107 |
 | [Corpus Page 5](Corpus-Testing-05) | 433 to 540 | 20 | 107 |
-| [Corpus Page 6](Corpus-Testing-06) | 541 to 648 | 17 | 108 |
-| [Corpus Page 7](Corpus-Testing-07) | 649 to 756 | 27 | 107 |
+| [Corpus Page 6](Corpus-Testing-06) | 541 to 648 | 16 | 108 |
+| [Corpus Page 7](Corpus-Testing-07) | 649 to 756 | 28 | 107 |
 | [Corpus Page 8](Corpus-Testing-08) | 757 to 864 | 33 | 108 |
 | [Corpus Page 9](Corpus-Testing-09) | 865 to 972 | 30 | 107 |
-| [Corpus Page 10](Corpus-Testing-10) | 973 to 1,080 | 28 | 107 |
+| [Corpus Page 10](Corpus-Testing-10) | 973 to 1,080 | 29 | 107 |
 | [Corpus Page 11](Corpus-Testing-11) | 1,081 to 1,188 | 21 | 108 |
 | [Corpus Page 12](Corpus-Testing-12) | 1,189 to 1,296 | 33 | 108 |
 | [Corpus Page 13](Corpus-Testing-13) | 1,297 to 1,404 | 33 | 108 |
@@ -117,22 +117,22 @@ The boards are numbered in order of project and then path, 108 to a page.
 | [Corpus Page 15](Corpus-Testing-15) | 1,513 to 1,620 | 29 | 108 |
 | [Corpus Page 16](Corpus-Testing-16) | 1,621 to 1,728 | 38 | 108 |
 | [Corpus Page 17](Corpus-Testing-17) | 1,729 to 1,836 | 44 | 108 |
-| [Corpus Page 18](Corpus-Testing-18) | 1,837 to 1,944 | 47 | 108 |
+| [Corpus Page 18](Corpus-Testing-18) | 1,837 to 1,944 | 46 | 108 |
 | [Corpus Page 19](Corpus-Testing-19) | 1,945 to 2,052 | 36 | 108 |
-| [Corpus Page 20](Corpus-Testing-20) | 2,053 to 2,160 | 26 | 108 |
+| [Corpus Page 20](Corpus-Testing-20) | 2,053 to 2,160 | 27 | 108 |
 | [Corpus Page 21](Corpus-Testing-21) | 2,161 to 2,268 | 36 | 108 |
 | [Corpus Page 22](Corpus-Testing-22) | 2,269 to 2,376 | 32 | 108 |
-| [Corpus Page 23](Corpus-Testing-23) | 2,377 to 2,484 | 15 | 106 |
-| [Corpus Page 24](Corpus-Testing-24) | 2,485 to 2,592 | 28 | 108 |
+| [Corpus Page 23](Corpus-Testing-23) | 2,377 to 2,484 | 14 | 107 |
+| [Corpus Page 24](Corpus-Testing-24) | 2,485 to 2,592 | 27 | 107 |
 | [Corpus Page 25](Corpus-Testing-25) | 2,593 to 2,700 | 20 | 108 |
-| [Corpus Page 26](Corpus-Testing-26) | 2,701 to 2,808 | 32 | 108 |
+| [Corpus Page 26](Corpus-Testing-26) | 2,701 to 2,808 | 31 | 108 |
 | [Corpus Page 27](Corpus-Testing-27) | 2,809 to 2,916 | 13 | 108 |
 | [Corpus Page 28](Corpus-Testing-28) | 2,917 to 3,024 | 29 | 108 |
-| [Corpus Page 29](Corpus-Testing-29) | 3,025 to 3,100 | 10 | 76 |
+| [Corpus Page 29](Corpus-Testing-29) | 3,025 to 3,101 | 10 | 77 |
 
 ## What Did Not Pass
 
-Of the 3,100 boards, 7 did not pass in all six runs, none of them for a fault of KESE (each board's section says what stopped it):
+Of the 3,101 boards, 7 did not pass in all six runs, none of them for a fault of KESE (each board's section says what stopped it):
 
-- **Bad design according to KESE (7 boards):** the file puts copper of two nets on top of each other, a short KiCad's DRC reports. KESE models what the file says, so the Verifier rightly finds the two nets' solids overlapping: [librem5_mainboard](Corpus-Testing-10#1073-librem5_mainboard), [CM5RevEng](Corpus-Testing-23#2484-cm5reveng), [denso079721_outline-append](Corpus-Testing-23#2431-denso079721_outline-append), [scalenode-cm4-baseboard](Corpus-Testing-04#398-scalenode-cm4-baseboard), [gd VGC proto pcb](Corpus-Testing-05#512-gd-vgc-proto-pcb), [.kicad_pcb](Corpus-Testing-07#744-kicad_pcb), [NewBrain Original](Corpus-Testing-09#970-newbrain-original).
+- **Bad design according to KESE (7 boards):** the file puts copper of two nets on top of each other, a short KiCad's DRC reports. KESE models what the file says, so the Verifier rightly finds the two nets' solids overlapping: [librem5_mainboard](Corpus-Testing-10#1074-librem5_mainboard), [CM5RevEng](Corpus-Testing-24#2485-cm5reveng), [denso079721_outline-append](Corpus-Testing-23#2432-denso079721_outline-append), [scalenode-cm4-baseboard](Corpus-Testing-04#398-scalenode-cm4-baseboard), [gd VGC proto pcb](Corpus-Testing-05#513-gd-vgc-proto-pcb), [.kicad_pcb](Corpus-Testing-07#745-kicad_pcb), [NewBrain Original](Corpus-Testing-09#971-newbrain-original).
 - **Failed because of KESE:** none.
