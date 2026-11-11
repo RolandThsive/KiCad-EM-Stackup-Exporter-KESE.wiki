@@ -1,6 +1,6 @@
 # Corpus Testing
 
-Every board in [Credits](Credits), 3,102 KiCad boards from 801 open hardware projects, exported by the current KESE once for every file format each mode writes, board by board, in the style of the [Feature Test Collection](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Feature-Test-Collection):
+Every board in [Credits](Credits), 3,103 KiCad boards from 801 open hardware projects, exported by the current KESE once for every file format each mode writes, board by board, in the style of the [Feature Test Collection](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Feature-Test-Collection):
 
 - Each board was run six times, **one file format a run**: in simulation mode with GLB, with STEP, with STL and with OBJ, and in visual mode with GLB and with OBJ (visual mode is a surface, not solids, so KESE does not write STEP or STL in it). One format a run gives each format its own time, file size and peak memory.
 - Every run had the Verifier, the solder mask and the silkscreen on. Each bar of a board's chart is one stage's seconds in that run, from the `timing` block of [`report.txt`](https://github.com/RolandThsive/KiCad-EM-Stackup-Exporter-KESE/wiki/Project-Output-Organization#1122-reporttxt).
@@ -19,7 +19,7 @@ python run_KESE.py B --mode visual --format F --verify \
 
 **A run that failed was run again on 10 November 2026, with the same settings: one that KESE had got wrong, with the fixes to KESE made for it, and one stopped at the 11 GB cap, with the cap raised to 14.5 GB, and, where that was not enough, on 11 November 2026, with no memory cap and no time limit on a 16 GB machine with swap added (its seconds then include waiting on the swap). A run that passed then shows the new run, and its board says so in a Run again row; a run that failed again keeps its first result.**
 
-3,095 of the 3,102 boards passed the Verifier in all six runs. The 7 others are listed by why under [What Did Not Pass](#what-did-not-pass).
+3,096 of the 3,103 boards passed the Verifier in all six runs. The 7 others are listed by why under [What Did Not Pass](#what-did-not-pass).
 
 ## Grading A Board's Complexity
 
@@ -64,28 +64,28 @@ features = the sum of the weights of the features present
 
 | Feature | Present when the file has | Weight | Boards in this corpus |
 |---|---|---:|---:|
-| Through vias | `(via (at ...` with no type | 15 | 2,714 |
-| Blind and buried vias | `(via blind ...`, `(via buried ...` | 40 | 33 |
+| Through vias | `(via (at ...` with no type | 15 | 2,715 |
+| Blind and buried vias | `(via blind ...`, `(via buried ...` | 40 | 34 |
 | Microvias | `(via micro ...` | 40 | 21 |
 | Backdrills | `(backdrill ...`, `(tertiary_drill ...` | 40 | 0 |
 | Counterbores and countersinks | `(front_post_machining counterbore ...`, and `countersink`, front or back | 25 | 0 |
 | Covered, plugged, capped or filled vias | `(covering ...)` or `(plugging ...)` with a `yes`, `(capping yes)`, `(filling yes)` | 30 | 2 |
 | Padstacks | `(padstack ...` | 30 | 20 |
-| Slotted holes | `(drill oval ...` | 10 | 1,020 |
-| Custom pads | a pad of shape `custom` | 15 | 611 |
-| Rounded, trapezoid or chamfered pads | a pad of shape `roundrect` or `trapezoid`, or `(chamfer ...` | 10 | 2,280 |
+| Slotted holes | `(drill oval ...` | 10 | 1,021 |
+| Custom pads | a pad of shape `custom` | 15 | 612 |
+| Rounded, trapezoid or chamfered pads | a pad of shape `roundrect` or `trapezoid`, or `(chamfer ...` | 10 | 2,281 |
 | Drill offsets | `(drill ... (offset ...))` | 10 | 146 |
 | Arc tracks | `(arc (start ...` (KiCad 6 and later) | 15 | 373 |
-| Filled zones | `(filled_polygon ...` or `(fill_segments ...` | 20 | 2,553 |
-| Copper drawings | a `gr_line`, `gr_arc`, `gr_circle`, `gr_rect`, `gr_poly` or `gr_curve` on a copper layer | 10 | 668 |
-| Copper text | a `gr_text` on a copper layer | 10 | 475 |
-| Curved board outline | an arc, circle or curve on `Edge.Cuts` | 10 | 1,655 |
-| Knockout text | `knockout` | 15 | 456 |
+| Filled zones | `(filled_polygon ...` or `(fill_segments ...` | 20 | 2,554 |
+| Copper drawings | a `gr_line`, `gr_arc`, `gr_circle`, `gr_rect`, `gr_poly` or `gr_curve` on a copper layer | 10 | 669 |
+| Copper text | a `gr_text` on a copper layer | 10 | 476 |
+| Curved board outline | an arc, circle or curve on `Edge.Cuts` | 10 | 1,656 |
+| Knockout text | `knockout` | 15 | 457 |
 | Truetype text | `(face "...")` other than `"KiCad Font"` | 15 | 238 |
 | Hatched fills | `(fill hatch)` | 25 | 2 |
 | Tracks bare of mask | a `segment` with `(layers "F.Cu" "F.Mask")` or the back's | 15 | 20 |
-| Stack-up | `(stackup ...` | 20 | 1,609 |
-| Dielectric εr and tanδ | `(epsilon_r ...` | 10 | 1,609 |
+| Stack-up | `(stackup ...` | 20 | 1,610 |
+| Dielectric εr and tanδ | `(epsilon_r ...` | 10 | 1,610 |
 | Copper finish | `(copper_finish ...)` other than `None` | 15 | 296 |
 | Mask and silkscreen colours | a `(color ...)` on a mask or silkscreen layer of the stack-up | 5 | 527 |
 | Castellated pads | `pad_prop_castellated` or `(castellated_pads yes)` | 25 | 16 |
@@ -100,39 +100,39 @@ The boards are numbered in order of project and then path, 108 to a page.
 
 | Page | Boards | Projects | Passed all six runs |
 |---|---|---:|---:|
-| [Corpus Page 1](Corpus-Testing-01) | 1 to 108 | 16 | 108 |
-| [Corpus Page 2](Corpus-Testing-02) | 109 to 216 | 3 | 108 |
+| [Corpus Page 1](Corpus-Testing-01) | 1 to 108 | 15 | 108 |
+| [Corpus Page 2](Corpus-Testing-02) | 109 to 216 | 4 | 108 |
 | [Corpus Page 3](Corpus-Testing-03) | 217 to 324 | 11 | 108 |
 | [Corpus Page 4](Corpus-Testing-04) | 325 to 432 | 93 | 107 |
 | [Corpus Page 5](Corpus-Testing-05) | 433 to 540 | 20 | 107 |
 | [Corpus Page 6](Corpus-Testing-06) | 541 to 648 | 16 | 108 |
-| [Corpus Page 7](Corpus-Testing-07) | 649 to 756 | 27 | 107 |
-| [Corpus Page 8](Corpus-Testing-08) | 757 to 864 | 33 | 108 |
-| [Corpus Page 9](Corpus-Testing-09) | 865 to 972 | 30 | 107 |
-| [Corpus Page 10](Corpus-Testing-10) | 973 to 1,080 | 29 | 107 |
+| [Corpus Page 7](Corpus-Testing-07) | 649 to 756 | 28 | 107 |
+| [Corpus Page 8](Corpus-Testing-08) | 757 to 864 | 34 | 108 |
+| [Corpus Page 9](Corpus-Testing-09) | 865 to 972 | 30 | 108 |
+| [Corpus Page 10](Corpus-Testing-10) | 973 to 1,080 | 29 | 106 |
 | [Corpus Page 11](Corpus-Testing-11) | 1,081 to 1,188 | 21 | 108 |
 | [Corpus Page 12](Corpus-Testing-12) | 1,189 to 1,296 | 33 | 108 |
 | [Corpus Page 13](Corpus-Testing-13) | 1,297 to 1,404 | 33 | 108 |
 | [Corpus Page 14](Corpus-Testing-14) | 1,405 to 1,512 | 24 | 108 |
-| [Corpus Page 15](Corpus-Testing-15) | 1,513 to 1,620 | 29 | 108 |
-| [Corpus Page 16](Corpus-Testing-16) | 1,621 to 1,728 | 37 | 108 |
-| [Corpus Page 17](Corpus-Testing-17) | 1,729 to 1,836 | 44 | 108 |
-| [Corpus Page 18](Corpus-Testing-18) | 1,837 to 1,944 | 45 | 108 |
-| [Corpus Page 19](Corpus-Testing-19) | 1,945 to 2,052 | 37 | 108 |
+| [Corpus Page 15](Corpus-Testing-15) | 1,513 to 1,620 | 28 | 108 |
+| [Corpus Page 16](Corpus-Testing-16) | 1,621 to 1,728 | 36 | 108 |
+| [Corpus Page 17](Corpus-Testing-17) | 1,729 to 1,836 | 45 | 108 |
+| [Corpus Page 18](Corpus-Testing-18) | 1,837 to 1,944 | 44 | 108 |
+| [Corpus Page 19](Corpus-Testing-19) | 1,945 to 2,052 | 38 | 108 |
 | [Corpus Page 20](Corpus-Testing-20) | 2,053 to 2,160 | 28 | 108 |
 | [Corpus Page 21](Corpus-Testing-21) | 2,161 to 2,268 | 35 | 108 |
-| [Corpus Page 22](Corpus-Testing-22) | 2,269 to 2,376 | 32 | 108 |
-| [Corpus Page 23](Corpus-Testing-23) | 2,377 to 2,484 | 13 | 107 |
-| [Corpus Page 24](Corpus-Testing-24) | 2,485 to 2,592 | 28 | 107 |
+| [Corpus Page 22](Corpus-Testing-22) | 2,269 to 2,376 | 33 | 108 |
+| [Corpus Page 23](Corpus-Testing-23) | 2,377 to 2,484 | 12 | 107 |
+| [Corpus Page 24](Corpus-Testing-24) | 2,485 to 2,592 | 29 | 107 |
 | [Corpus Page 25](Corpus-Testing-25) | 2,593 to 2,700 | 21 | 108 |
 | [Corpus Page 26](Corpus-Testing-26) | 2,701 to 2,808 | 30 | 108 |
-| [Corpus Page 27](Corpus-Testing-27) | 2,809 to 2,916 | 14 | 108 |
+| [Corpus Page 27](Corpus-Testing-27) | 2,809 to 2,916 | 15 | 108 |
 | [Corpus Page 28](Corpus-Testing-28) | 2,917 to 3,024 | 29 | 108 |
-| [Corpus Page 29](Corpus-Testing-29) | 3,025 to 3,102 | 10 | 78 |
+| [Corpus Page 29](Corpus-Testing-29) | 3,025 to 3,103 | 10 | 79 |
 
 ## What Did Not Pass
 
-Of the 3,102 boards, 7 did not pass in all six runs, none of them for a fault of KESE (each board's section says what stopped it):
+Of the 3,103 boards, 7 did not pass in all six runs, none of them for a fault of KESE (each board's section says what stopped it):
 
-- **Bad design according to KESE (7 boards):** the file puts copper of two nets on top of each other, a short KiCad's DRC reports. KESE models what the file says, so the Verifier rightly finds the two nets' solids overlapping: [librem5_mainboard](Corpus-Testing-10#1075-librem5_mainboard), [CM5RevEng](Corpus-Testing-24#2486-cm5reveng), [denso079721_outline-append](Corpus-Testing-23#2433-denso079721_outline-append), [scalenode-cm4-baseboard](Corpus-Testing-04#398-scalenode-cm4-baseboard), [gd VGC proto pcb](Corpus-Testing-05#513-gd-vgc-proto-pcb), [.kicad_pcb](Corpus-Testing-07#746-kicad_pcb), [NewBrain Original](Corpus-Testing-09#972-newbrain-original).
+- **Bad design according to KESE (7 boards):** the file puts copper of two nets on top of each other, a short KiCad's DRC reports. KESE models what the file says, so the Verifier rightly finds the two nets' solids overlapping: [librem5_mainboard](Corpus-Testing-10#1076-librem5_mainboard), [CM5RevEng](Corpus-Testing-24#2487-cm5reveng), [denso079721_outline-append](Corpus-Testing-23#2434-denso079721_outline-append), [scalenode-cm4-baseboard](Corpus-Testing-04#399-scalenode-cm4-baseboard), [gd VGC proto pcb](Corpus-Testing-05#514-gd-vgc-proto-pcb), [.kicad_pcb](Corpus-Testing-07#747-kicad_pcb), [NewBrain Original](Corpus-Testing-10#973-newbrain-original).
 - **Failed because of KESE:** none.
