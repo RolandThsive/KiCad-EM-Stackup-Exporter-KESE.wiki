@@ -33,4 +33,4 @@ In no fixed order:
 
 | Previous | Next |
 |:---|---:|
-| [Glossary](Glossary) | [Credits](Credits) |
+| [Glossary](Glossary) | [License](License) |

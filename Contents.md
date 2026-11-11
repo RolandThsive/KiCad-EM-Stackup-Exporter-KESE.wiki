@@ -43,7 +43,6 @@ All pages of this wiki, in reading order.
 
 - [Glossary](Glossary)
 - [Future Upgrades And Planning](Future-Upgrades-And-Planning)
-- [Credits](Credits)
 - [License](License)
 
 | Previous | Next |
