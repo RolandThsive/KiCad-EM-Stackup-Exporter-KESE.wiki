@@ -113,4 +113,4 @@ results; see [Parameter Reference](Parameter-Reference).
 
 | Previous | Next |
 |:---|---:|
-| [Output Modes](Output-Modes) | [Board](Board) |
+| [Output Modes](Output-Modes) | [Project Output Organization](Project-Output-Organization) |

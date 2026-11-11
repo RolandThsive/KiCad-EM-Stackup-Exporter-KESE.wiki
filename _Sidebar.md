@@ -11,6 +11,7 @@
 - [Stack-Up Model](Stack-Up-Model)
 - [Output Modes](Output-Modes)
 - [Choosing An Export](Choosing-An-Export)
+- [Project Output Organization](Project-Output-Organization)
 
 **Features**
 - [Board](Board)
@@ -20,19 +21,19 @@
 - [Silkscreens](Silkscreens)
 - [Solder Masks](Solder-Masks)
 
-**Reference**
-- [Parameter Reference](Parameter-Reference)
-- [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
-- [Material Properties](Material-Properties)
-- [Project Output Organization](Project-Output-Organization)
-- [KiCad And Solver Compatibility](Compatibility)
-- [openEMS Workflow](OpenEMS-Workflow)
+**Tests**
 - [Feature Test Collection](Feature-Test-Collection)
 - [Corpus Testing](Corpus-Testing)
 
+**References And Compatibilities**
+- [Parameter Reference](Parameter-Reference)
+- [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
+- [Material Properties](Material-Properties)
+- [KiCad And Solver Compatibility](Compatibility)
+- [openEMS Workflow](OpenEMS-Workflow)
+
 **Research And Community**
 - [Glossary](Glossary)
-- [Immediate Next Steps](Immediate-Next-Steps)
 - [Future Upgrades And Planning](Future-Upgrades-And-Planning)
 - [Credits](Credits)
 - [License](License)
