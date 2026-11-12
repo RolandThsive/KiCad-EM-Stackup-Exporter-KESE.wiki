@@ -130,4 +130,4 @@ In no fixed order:
 
 | Previous | Next |
 |:---|---:|
-| [Glossary](Glossary) | [License](License) |
+| [Glossary](Glossary) | [Real PCB Stackup](Real-PCB-Stackup) |
