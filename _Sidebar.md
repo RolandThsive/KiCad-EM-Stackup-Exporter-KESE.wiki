@@ -25,6 +25,13 @@
 - [Feature Test Collection](Feature-Test-Collection)
 - [Corpus Testing](Corpus-Testing)
 
+**FEM Solvers' Integration**
+- [Walkthrough](Walkthrough)
+- [Simulating Your Own Board](Simulating-Your-Own-Board)
+- [Test Boards And Results](Test-Boards-And-Results)
+- [Accuracy](Accuracy)
+- [Troubleshooting](Troubleshooting)
+
 **References And Compatibilities**
 - [Parameter Reference](Parameter-Reference)
 - [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
@@ -33,6 +40,7 @@
 - [openEMS Workflow](OpenEMS-Workflow)
 
 **Research And Community**
+- [Solvers Comparison](Solvers-Comparison)
 - [Glossary](Glossary)
 - [Future Upgrades And Planning](Future-Upgrades-And-Planning)
 - [Real PCB Stackup](Real-PCB-Stackup)

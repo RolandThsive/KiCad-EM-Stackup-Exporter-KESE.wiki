@@ -31,7 +31,35 @@ All pages of this wiki, in reading order.
 - [Feature Test Collection](Feature-Test-Collection)
 - [Corpus Testing](Corpus-Testing)
 
-## 2.5 References And Compatibilities
+## 2.5 FEM Solvers' Integration
+
+- [Walkthrough](Walkthrough)
+  - [Elmer FEM Walkthrough](Elmer-FEM-Walkthrough)
+  - [PyPEEC Walkthrough](PyPEEC-Walkthrough)
+  - [FastHenry Walkthrough](FastHenry-Walkthrough)
+  - [Palace Walkthrough](Palace-Walkthrough)
+- [Simulating Your Own Board](Simulating-Your-Own-Board)
+  - [Elmer FEM Simulating Your Own Board](Elmer-FEM-Simulating-Your-Own-Board)
+  - [PyPEEC Simulating Your Own Board](PyPEEC-Simulating-Your-Own-Board)
+  - [FastHenry Simulating Your Own Board](FastHenry-Simulating-Your-Own-Board)
+  - [Palace Simulating Your Own Board](Palace-Simulating-Your-Own-Board)
+- [Test Boards And Results](Test-Boards-And-Results)
+  - [Elmer FEM Test Boards And Results](Elmer-FEM-Test-Boards-And-Results)
+  - [PyPEEC Test Boards And Results](PyPEEC-Test-Boards-And-Results)
+  - [FastHenry Test Boards And Results](FastHenry-Test-Boards-And-Results)
+  - [Palace Test Boards And Results](Palace-Test-Boards-And-Results)
+- [Accuracy](Accuracy)
+  - [Elmer FEM Accuracy](Elmer-FEM-Accuracy)
+  - [PyPEEC Accuracy](PyPEEC-Accuracy)
+  - [FastHenry Accuracy](FastHenry-Accuracy)
+  - [Palace Accuracy](Palace-Accuracy)
+- [Troubleshooting](Troubleshooting)
+  - [Elmer FEM Troubleshooting](Elmer-FEM-Troubleshooting)
+  - [PyPEEC Troubleshooting](PyPEEC-Troubleshooting)
+  - [FastHenry Troubleshooting](FastHenry-Troubleshooting)
+  - [Palace Troubleshooting](Palace-Troubleshooting)
+
+## 2.6 References And Compatibilities
 
 - [Parameter Reference](Parameter-Reference)
 - [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
@@ -39,8 +67,9 @@ All pages of this wiki, in reading order.
 - [KiCad And Solver Compatibility](Compatibility)
 - [openEMS Workflow](OpenEMS-Workflow)
 
-## 2.6 Research And Community
+## 2.7 Research And Community
 
+- [Solvers Comparison](Solvers-Comparison)
 - [Glossary](Glossary)
 - [Future Upgrades And Planning](Future-Upgrades-And-Planning)
 - [Real PCB Stackup](Real-PCB-Stackup)
